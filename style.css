@@ -1684,3 +1684,11 @@ html { color-scheme: light; }
 
 .reading-list{list-style:none;padding-left:0;max-width:70ch}
 .reading-list li+li{margin-top:10px}
+
+/* New-article notice on the home page */
+.hero-notice { margin-top: 28px; max-width: 640px; padding: 18px 22px; background: rgba(255,255,255,0.7); border: 1px solid rgba(15,26,48,0.14); border-left: 4px solid var(--gold-400); border-radius: 0 10px 10px 0; }
+.hero-notice-title { font-family: var(--font-body); font-size: 1.05rem; font-weight: 700; color: var(--white); margin-bottom: 6px; }
+.hero-notice-ref, .hero-notice-sum { font-size: 0.95rem; line-height: 1.6; color: var(--slate-100); margin-bottom: 8px; }
+.hero-notice-sum { color: var(--slate-200); }
+.hero-notice-links { margin: 0; font-size: 0.95rem; }
+@media (max-width: 900px) { .hero-notice { margin-left: auto; margin-right: auto; text-align: left; } }
