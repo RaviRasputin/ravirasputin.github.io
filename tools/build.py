@@ -8,9 +8,9 @@ index.html and one index.html per sub-folder (about/, publications/, ...) plus s
 import json, re, os, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://ravirasputin.github.io'
-CSS_V = '20261128c'
-UPDATED = '26 November 2026'
-UPDATED_ISO = '2026-11-26'
+CSS_V = '20261204e'
+UPDATED = '4 December 2026'
+UPDATED_ISO = '2026-12-04'
 
 PAGES = [  # slug, path, nav href, description
  ('home', '/', None, 'Ravi Kumar, Senior Research Fellow and PhD candidate in International Relations, Central University of Kerala. Research on status, rising powers, and India’s foreign and nuclear policy.'),
@@ -47,7 +47,7 @@ HIDDEN = {'thesis'}  # built but kept out of the sitemap and marked noindex
 urls = []
 for slug, path, navhref, desc in PAGES:
     body = read('src/pages/%s.html' % slug)
-    h2 = re.search(r'<h2[^>]*>(.*?)</h2>', body, re.S)
+    h2 = re.search(r'<h1[^>]*>(.*?)</h1>', body, re.S)
     base = 'Ravi Kumar | International Relations, Central University of Kerala'
     title = base if slug == 'home' else re.sub(r'<[^>]+>', '', h2.group(1)).strip() + ' | Ravi Kumar'
     nav = nav_t
