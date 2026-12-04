@@ -100,11 +100,7 @@ section {
 }
 
 /* ===== ANIMATIONS ===== */
-.reveal {
-  opacity: 0;
-  transform: translateY(12px);
-  transition: opacity 0.4s ease, transform 0.4s ease;
-}
+.reveal { transition: opacity 0.4s ease; }
 
 .reveal.visible {
   opacity: 1;
@@ -1185,7 +1181,7 @@ section {
   flex-shrink: 0;
 }
 
-.contact-item h4 {
+.contact-item h3, .contact-item h4 {
   font-size: 0.75rem;
   font-weight: 600;
   color: var(--gold-400);
@@ -1513,7 +1509,7 @@ section {
 /* ===== Batch 2: navigation, CV and Teaching pages, footer ===== */
 .skip-link{position:absolute;left:16px;top:-60px;z-index:2000;background:var(--gold-400);color:var(--navy-900);padding:8px 14px;border-radius:4px}
 .skip-link:focus{top:12px}
-main:focus, h2[tabindex="-1"]:focus{outline:none}
+main:focus, h1[tabindex="-1"]:focus, h2[tabindex="-1"]:focus{outline:none}
 .nav-links{align-items:center;gap:30px}
 .nav-links a{font-size:.95rem;white-space:nowrap}
 .nav-group{position:relative}
