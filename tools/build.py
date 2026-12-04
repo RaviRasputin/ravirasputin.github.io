@@ -8,9 +8,9 @@ index.html and one index.html per sub-folder (about/, publications/, ...) plus s
 import json, re, os, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://ravirasputin.github.io'
-CSS_V = '20261128c'
-UPDATED = '26 November 2026'
-UPDATED_ISO = '2026-11-26'
+CSS_V = '20261204a'
+UPDATED = '4 December 2026'
+UPDATED_ISO = '2026-12-04'
 
 PAGES = [  # slug, path, nav href, description
  ('home', '/', None, 'Ravi Kumar, Senior Research Fellow and PhD candidate in International Relations, Central University of Kerala. Research on status, rising powers, and India’s foreign and nuclear policy.'),
