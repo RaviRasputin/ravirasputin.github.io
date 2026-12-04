@@ -11,9 +11,9 @@
   --gold-400: #2f3d5c;   /* accent (labels, rules, borders) */
   --gold-300: #1d2740;   /* accent text and links */
   --gold-200: #55617a;   /* lighter accent */
-  --slate-100: #1d2740;  /* body text */
-  --slate-200: #34405a;  /* secondary text */
-  --slate-300: #55617a;  /* muted text */
+  --slate-100: #0b0f19;  /* body text */
+  --slate-200: #1a2233;  /* secondary text */
+  --slate-300: #2a3347;  /* muted text */
   --white: #0f1a30;      /* headings and strong text */
   --font-heading: 'Times New Roman', Times, 'Liberation Serif', serif;
   --font-body: 'Times New Roman', Times, 'Liberation Serif', serif;
@@ -1692,3 +1692,7 @@ html { color-scheme: light; }
 .hero-notice-sum { color: var(--slate-200); }
 .hero-notice-links { margin: 0; font-size: 0.95rem; }
 @media (max-width: 900px) { .hero-notice { margin-left: auto; margin-right: auto; text-align: left; } }
+
+/* Darker text for readability on the cream background */
+.hero-desc, .hero-book-note, .hero-availability, .news-list, .news-list span, .hero-notice-ref, .hero-notice-sum { color: var(--slate-100); }
+.news-date { color: var(--slate-100); }
