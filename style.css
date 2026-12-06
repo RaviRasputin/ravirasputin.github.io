@@ -1765,3 +1765,7 @@ body > .footer { flex-shrink: 0; }
 .hero-desc, .hero-book-note, .hero-news, .hero-notice { max-width: 920px; }
 @media (min-width: 901px) { .photo-frame { width: 360px; height: 360px; } }
 .hero > .container { width: 100%; }
+
+/* Latest-work notice in a pale maritime blue */
+.hero-notice { background: #eef5fb; border-color: #cddff0; border-left-color: #3b7ea8; }
+.hero-notice-title { color: #17496b; }
