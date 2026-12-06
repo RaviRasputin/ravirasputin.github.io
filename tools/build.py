@@ -8,7 +8,7 @@ index.html and one index.html per sub-folder (about/, publications/, ...) plus s
 import json, re, os, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://ravirasputin.github.io'
-CSS_V = '20261206b'
+CSS_V = '20261206c'
 UPDATED = '6 December 2026'
 UPDATED_ISO = '2026-12-06'
 
@@ -29,7 +29,7 @@ PAGES = [  # slug, path, nav href, description
  ('writing', '/writing/', '/writing/', 'Essays, stories and occasional notes by Ravi Kumar.'),
  ('contact', '/contact/', '/contact/', 'Contact details, academic profiles and CV download.'),
 ]
-COFFEE_URL = ''  # set to the Buy Me a Coffee page, e.g. 'https://buymeacoffee.com/yourname'; empty hides every coffee link
+COFFEE_URL = 'https://buymeacoffee.com/ravikalonia'  # set to the Buy Me a Coffee page, e.g. 'https://buymeacoffee.com/yourname'; empty hides every coffee link
 MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December']
 def nice_date(d):
     y, m, dd = d.split('-'); return '%d %s %s' % (int(dd), MONTHS[int(m) - 1], y)
