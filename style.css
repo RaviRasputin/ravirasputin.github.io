@@ -1751,3 +1751,9 @@ body > .footer { flex-shrink: 0; }
 .rec-date { flex: 0 0 210px; font-weight: 700; color: var(--white); font-size: .98rem; line-height: 1.5; }
 .rec-list h4 { margin-bottom: 4px; }
 @media (max-width: 900px) { .rec-date { flex: none; } }
+
+/* Hero text: justified intro, book note kept within the notice box width, photo nearer the intro */
+.hero-desc { text-align: justify; hyphens: auto; -webkit-hyphens: auto; max-width: 760px; }
+.hero-book-note { max-width: 760px; }
+@media (min-width: 901px) { .hero-photo { padding-top: 80px; } }
+@media (max-width: 900px) { .hero-desc { text-align: center; } }
