@@ -1769,3 +1769,12 @@ body > .footer { flex-shrink: 0; }
 /* Latest-work notice in a pale maritime blue */
 .hero-notice { background: #eef5fb; border-color: #cddff0; border-left-color: #3b7ea8; }
 .hero-notice-title { color: #17496b; }
+
+/* ===== One page width for every page: nav, content and footer share the same edges ===== */
+:root { --page-max: 1440px; --gutter: clamp(20px, 4.5vw, 64px); }
+.container, .nav-inner { max-width: var(--page-max); padding-left: var(--gutter); padding-right: var(--gutter); margin-left: auto; margin-right: auto; }
+@media (min-width: 1500px) { .container, .nav-inner { padding-left: var(--gutter); padding-right: var(--gutter); } }
+@media (max-width: 900px) { .container, .nav-inner { padding-left: 24px; padding-right: 24px; } }
+.hero-grid { grid-template-columns: minmax(0, 1fr) 360px; gap: 80px; }
+.hero-photo { justify-self: end; }
+@media (max-width: 900px) { .hero-photo { justify-self: center; } }
