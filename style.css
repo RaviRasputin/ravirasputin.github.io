@@ -1787,5 +1787,14 @@ body > .footer { flex-shrink: 0; }
 @media (max-width: 900px) {
   .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .hero-photo { justify-self: center; }
-  .hero-desc { hyphens: manual; -webkit-hyphens: manual; }
+}
+
+/* Phones: justified running text on every page; hyphenation keeps the word spacing even */
+@media (max-width: 900px) {
+  main p, main li, main dd, .hero-desc, .hero-book-note, .hero-availability, .hero-notice-sum {
+    text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; text-align-last: auto;
+  }
+  main .hero-subtitle { text-align: center; hyphens: manual; }
+  main .section-label, main .pub-meta, main .rec-date, main .genre-tag, main .btn-primary, main .btn-secondary,
+  main figcaption, main .caption, main .post-date { text-align: left; hyphens: manual; }
 }
