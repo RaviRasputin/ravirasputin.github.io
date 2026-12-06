@@ -1744,3 +1744,4 @@ body > .footer { flex-shrink: 0; }
 .coffee-upi { font-size: .92rem; color: var(--slate-300); }
 .upi-qr { width: 150px; height: auto; flex: none; border: 1px solid rgba(15,26,48,0.14); border-radius: 8px; background: #fff; }
 @media (max-width: 520px) { .coffee-box { flex-direction: column; align-items: flex-start; } }
+.section-note { margin-top: 28px; font-size: .98rem; color: var(--slate-200); }
