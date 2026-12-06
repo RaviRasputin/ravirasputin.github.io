@@ -8,7 +8,7 @@ index.html and one index.html per sub-folder (about/, publications/, ...) plus s
 import json, re, os, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://ravirasputin.github.io'
-CSS_V = '20261206c'
+CSS_V = '20261206d'
 UPDATED = '6 December 2026'
 UPDATED_ISO = '2026-12-06'
 
@@ -72,7 +72,9 @@ def load_posts():
 POSTS = load_posts()
 def coffee_box():
     if not COFFEE_URL: return ''
-    return '<p class="coffee-box">If something here helped you, you can <a class="text-link" href="%s" target="_blank" rel="noopener noreferrer">buy me a coffee<span class="sr-only"> (opens in a new tab)</span></a>.</p>' % COFFEE_URL
+    return ('<div class="coffee-box"><div><p>If something here helped you, you can <a class="text-link" href="%s" target="_blank" rel="noopener noreferrer">buy me a coffee<span class="sr-only"> (opens in a new tab)</span></a>.</p>'
+            '<p class="coffee-upi">In India you can also pay by UPI: scan the code with any UPI app.</p></div>'
+            '<img class="upi-qr" src="/assets/images/upi-qr.png" alt="UPI QR code for supporting Ravi Kumar" width="150" height="141" loading="lazy"></div>') % COFFEE_URL
 def read(p): return open(os.path.join(ROOT, p), encoding='utf-8').read()
 def esc(t): return t.replace('&', '&amp;').replace('"', '&quot;')
 
