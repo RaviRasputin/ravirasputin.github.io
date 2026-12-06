@@ -8,7 +8,7 @@ index.html and one index.html per sub-folder (about/, publications/, ...) plus s
 import json, re, os, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://ravirasputin.github.io'
-CSS_V = '20261206o'
+CSS_V = '20261206p'
 UPDATED = '6 December 2026'
 UPDATED_ISO = '2026-12-06'
 
@@ -19,6 +19,7 @@ PAGES = [  # slug, path, nav href, description
  ('publications', '/publications/', '/publications/', 'Journal articles, book chapters and books by Ravi Kumar.'),
  ('research-in-progress', '/research-in-progress/', '/research-in-progress/', 'Current projects, forthcoming publications and manuscripts under review.'),
  ('phd-record', '/phd-record/', '/phd-record/', 'Dated record of the PhD programme at the Central University of Kerala, with courses, certificates, talks and seminars.'),
+ ('pmml-archive', '/pmml-archive/', '/pmml-archive/', 'Scans of Nehru-era J.N. (S.G.) files from the Prime Ministers\' Museum and Library, arranged by year, with downloadable PDFs.'),
  ('datasets', '/datasets/', '/datasets/', 'Open datasets: Lok Sabha and Rajya Sabha debates (Harvard Dataverse) and the Foreign Affairs Record archive.'),
  ('book-reviews', '/book-reviews/', '/book-reviews/', 'Published book reviews by Ravi Kumar, with covers, summaries and DOIs.'),
  ('talks', '/talks/', '/talks/', 'Talks, invited lectures and conference papers.'),
@@ -105,7 +106,7 @@ for slug, path, navhref, desc in PAGES:
     nav = nav_t
     if navhref:
         nav = nav.replace('<a href="%s">' % navhref, '<a href="%s" class="active-link" aria-current="page">' % navhref)
-        if navhref in ('/research/', '/publications/', '/research-in-progress/', '/phd-record/', '/datasets/', '/book-reviews/', '/talks/'):
+        if navhref in ('/research/', '/publications/', '/research-in-progress/', '/phd-record/', '/pmml-archive/', '/datasets/', '/book-reviews/', '/talks/'):
             nav = nav.replace('class="nav-group-toggle"', 'class="nav-group-toggle active-link"')
     has_lb = 'gallery-open' in body
     redirect = ''
