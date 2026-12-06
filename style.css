@@ -1782,3 +1782,10 @@ body > .footer { flex-shrink: 0; }
 /* Subject tags: smaller, sentence case, lighter */
 .book-genre-tags { gap: 6px; margin-bottom: 10px; }
 .genre-tag { font-size: 0.78rem; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--slate-300, #1c2332); background: transparent; border: 1px solid rgba(15,26,48,0.22); padding: 1px 9px; border-radius: 999px; line-height: 1.5; }
+
+/* Phones and small tablets: single-column hero (the wide-screen grid above must not apply) */
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .hero-photo { justify-self: center; }
+  .hero-desc { hyphens: manual; -webkit-hyphens: manual; }
+}
