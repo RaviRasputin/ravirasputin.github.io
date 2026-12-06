@@ -1757,3 +1757,11 @@ body > .footer { flex-shrink: 0; }
 .hero-book-note { max-width: 760px; }
 @media (min-width: 901px) { .hero-photo { padding-top: 80px; } }
 @media (max-width: 900px) { .hero-desc { text-align: center; } }
+
+/* Use more of wide screens */
+.container, .nav-inner { max-width: 1760px; }
+@media (min-width: 1500px) { .container, .nav-inner { padding-left: 80px; padding-right: 80px; } }
+.hero-grid { grid-template-columns: minmax(0, 1fr) 420px; gap: 100px; }
+.hero-desc, .hero-book-note, .hero-news, .hero-notice { max-width: 920px; }
+@media (min-width: 901px) { .photo-frame { width: 360px; height: 360px; } }
+.hero > .container { width: 100%; }
