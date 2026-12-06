@@ -1696,3 +1696,41 @@ html { color-scheme: light; }
 /* Darker text for readability on the cream background */
 .hero-desc, .hero-book-note, .hero-availability, .news-list, .news-list span, .hero-notice-ref, .hero-notice-sum { color: var(--slate-100); }
 .news-date { color: var(--slate-100); }
+
+/* ===== Wider layout, lighter background, darker text, writing section ===== */
+:root {
+  --navy-900: #fdfcfa;   /* page background, 40% lighter */
+  --navy-800: #f7f5ef;
+  --navy-700: #efebe0;
+  --slate-100: #05070d;
+  --slate-200: #10151f;
+  --slate-300: #1c2332;
+  --white: #090f1c;
+}
+.container { max-width: 1480px; padding: 0 56px; }
+.nav-inner { max-width: 1480px; padding: 0 56px; }
+.hero {
+  background:
+    radial-gradient(900px 520px at 88% 10%, rgba(15,26,48,0.04), transparent 60%),
+    linear-gradient(180deg, #fefdfb 0%, #faf8f3 100%);
+}
+.footer { background: #f5f0e5; }
+.hero-grid { grid-template-columns: 1fr 380px; gap: 80px; }
+.hero-desc { max-width: 680px; }
+.hero-news, .hero-notice { max-width: 760px; }
+.footer-grid .footer-links { max-width: 760px; flex-wrap: wrap; }
+@media (max-width: 900px) { .container, .nav-inner { padding: 0 24px; } .hero-grid { grid-template-columns: 1fr; gap: 32px; } }
+.post-list { list-style: none; max-width: 760px; }
+.post-item { padding: 22px 0; border-top: 1px solid rgba(15,26,48,0.14); }
+.post-item h3 { font-size: 1.3rem; margin-bottom: 4px; }
+.post-item h3 a { color: var(--white); }
+.post-item h3 a:hover { text-decoration: underline; }
+.post-meta { font-size: 0.9rem; color: var(--slate-300); margin-bottom: 8px; }
+.post { max-width: 720px; }
+.post-body p, .post-body li { font-size: 1.05rem; line-height: 1.85; margin-bottom: 1.1em; }
+.post-body h2 { font-size: 1.5rem; margin: 1.6em 0 .5em; }
+.post-body ul { margin: 0 0 1.1em 1.3em; }
+.post-body blockquote { border-left: 3px solid var(--gold-400); padding-left: 18px; margin: 1.2em 0; font-style: italic; }
+.post-back { margin-bottom: 14px; font-size: .95rem; }
+.coffee-box { max-width: 760px; margin-top: 32px; padding: 14px 18px; background: #fff; border: 1px solid rgba(15,26,48,0.14); border-radius: 10px; font-size: .98rem; }
+.post-body ul { list-style: disc; }
