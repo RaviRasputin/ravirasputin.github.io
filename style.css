@@ -1798,3 +1798,58 @@ body > .footer { flex-shrink: 0; }
   main .section-label, main .pub-meta, main .rec-date, main .genre-tag, main .btn-primary, main .btn-secondary,
   main figcaption, main .caption, main .post-date { text-align: left; hyphens: manual; }
 }
+
+/* ===== Plain styling: flat lists instead of cards, no motion, no decoration ===== */
+*, *::before, *::after { animation: none !important; transition: none !important; }
+.reveal, .reveal.visible, .hero-text, .hero-photo { opacity: 1 !important; transform: none !important; }
+.scroll-top { display: none !important; }
+
+/* Hero: no full-height centring, no glow */
+.hero { min-height: 0; display: block; padding: 112px 0 56px; background: none !important; }
+.hero::before, .hero::after { display: none !important; }
+.hero-photo { position: static !important; padding-top: 8px !important; }
+.photo-frame { width: 300px; height: auto; }
+.photo-frame::before { display: none; }
+.photo-frame img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 2px; border: 0; box-shadow: none; }
+@media (max-width: 900px) { .photo-frame { width: 170px; } }
+@media (min-width: 901px) { .photo-frame { width: 300px !important; height: auto !important; } }
+@media (max-width: 900px) { .photo-frame { height: auto !important; } }
+
+/* Boxes become ruled lists */
+.research-card, .pub-item, .conf-card, .teaching-card, .wip-project, .book-review-card, .current-read-card, .reading-now-card,
+.hero-notice, .mybook-feature, .companion-stats {
+  background: none !important; border: 0 !important; border-top: 1px solid rgba(15,26,48,0.16) !important; border-radius: 0 !important;
+  box-shadow: none !important; transform: none !important; padding-left: 0 !important; padding-right: 0 !important;
+}
+.research-card:hover, .pub-item:hover, .conf-card:hover, .teaching-card:hover, .wip-project:hover, .book-review-card:hover,
+.current-read-card:hover, .reading-now-card:hover { background: none !important; border-top-color: rgba(15,26,48,0.16) !important; box-shadow: none !important; transform: none !important; }
+.hero-notice { margin-top: 28px; padding-top: 16px !important; padding-bottom: 0 !important; max-width: 760px; }
+.reading-now-cover, .book-cover-img, .mybook-cover { box-shadow: none !important; }
+.cover-link:hover .reading-now-cover { transform: none !important; box-shadow: none !important; }
+
+/* Buttons: plain outlined links */
+.btn-primary, .btn-outline { border-radius: 2px; box-shadow: none !important; transform: none !important; }
+
+/* Tags and badges: plain words */
+.book-genre-tags { gap: 0; }
+.genre-tag { border: 0; background: none; padding: 0; border-radius: 0; font-size: 0.9rem; font-style: italic; color: var(--slate-300); }
+.genre-tag + .genre-tag::before { content: " · "; font-style: normal; }
+.status-badge, .wip-status { border: 0; background: none; padding: 0; border-radius: 0; font-style: italic; }
+.nav-submenu { box-shadow: none; }
+section, main > section { background: transparent !important; }
+.pub-item, .research-card, .book-review-card { padding-top: 14px !important; padding-bottom: 14px !important; }
+.hero-notice { max-width: none; }
+.status-badge, .status-badge.reading, .read-status .status-badge { background: none !important; border: 0 !important; padding: 0 !important; color: var(--slate-300) !important; font-style: italic; text-transform: none; letter-spacing: 0; }
+@media (max-width: 900px) { main .hero-notice-ref, main .news-list li, main .news-list span { text-align: left; hyphens: manual; } }
+.interests-list { display: block; margin-top: 8px; font-style: italic; }
+.interest-tag { display: inline; border: 0; background: none; padding: 0; border-radius: 0; font-size: 1rem; text-transform: none; letter-spacing: 0; color: var(--slate-300); }
+.interest-tag:not(:last-child)::after { content: " · "; font-style: normal; }
+
+/* CV: plain entries instead of a dotted timeline; About: plain photo and caption */
+.timeline { padding-left: 0; margin-top: 24px; }
+.timeline::before, .timeline-dot { display: none !important; }
+.timeline-item { padding-bottom: 22px; }
+.timeline-year { text-transform: none; letter-spacing: 0; font-weight: 400; font-style: italic; font-size: 0.95rem; }
+.about-image { border-radius: 2px; }
+.about-image img { transform: none !important; }
+.about-image-caption { position: static; background: none !important; padding: 6px 0 0; color: var(--slate-300) !important; font-size: 0.9rem; font-style: italic; }
