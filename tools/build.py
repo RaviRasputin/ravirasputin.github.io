@@ -8,7 +8,7 @@ index.html and one index.html per sub-folder (about/, publications/, ...) plus s
 import json, re, os, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://ravirasputin.github.io'
-CSS_V = '20261222d'
+CSS_V = '20261224b'
 UPDATED = '6 December 2026'
 UPDATED_ISO = '2026-12-06'
 
@@ -106,8 +106,10 @@ for slug, path, navhref, desc in PAGES:
     nav = nav_t
     if navhref:
         nav = nav.replace('<a href="%s">' % navhref, '<a href="%s" class="active-link" aria-current="page">' % navhref)
-        if navhref in ('/research/', '/publications/', '/research-in-progress/', '/phd-record/', '/pmml-archive/', '/datasets/', '/book-reviews/', '/talks/'):
-            nav = nav.replace('class="nav-group-toggle"', 'class="nav-group-toggle active-link"')
+        if navhref in ('/research/', '/publications/', '/research-in-progress/', '/pmml-archive/'):
+            nav = nav.replace('class="nav-group-toggle" aria-expanded="false" aria-controls="navResearch"', 'class="nav-group-toggle active-link" aria-expanded="false" aria-controls="navResearch"')
+        if navhref in ('/talks/', '/datasets/', '/phd-record/', '/book-reviews/', '/book/', '/reading/'):
+            nav = nav.replace('class="nav-group-toggle" aria-expanded="false" aria-controls="navMore"', 'class="nav-group-toggle active-link" aria-expanded="false" aria-controls="navMore"')
     has_lb = 'gallery-open' in body
     redirect = ''
     if slug == 'home':
